@@ -4,3 +4,7 @@ Version: 0.1.0
 Summary: BPINFOR-132 project spine, the application, and the fourteen practical sessions built on them
 Requires-Python: >=3.10
 Requires-Dist: pydantic<3,>=2.9
+Requires-Dist: pydantic-ai
+Requires-Dist: langgraph
+Requires-Dist: langgraph-checkpoint-sqlite
+Requires-Dist: pillow

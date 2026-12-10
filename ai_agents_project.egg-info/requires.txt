@@ -1,1 +1,5 @@
 pydantic<3,>=2.9
+pydantic-ai
+langgraph
+langgraph-checkpoint-sqlite
+pillow
